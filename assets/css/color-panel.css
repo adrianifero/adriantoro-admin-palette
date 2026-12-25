@@ -118,11 +118,33 @@
 	transition: border-color 0.15s ease, background 0.15s ease;
 }
 
-.atac-preset:hover,
-.atac-preset:focus,
-.atac-preset.is-active {
-	border-color: #2271b1;
-	background: #f0f6fc;
+.atac-preset:hover {
+	border-color: #8c8f94;
+	background: #f0f0f1;
+}
+
+.atac-preset:focus {
+	outline: none;
+}
+
+.atac-preset:focus-visible {
+	outline: 2px solid var(--atac-menu-highlight, #3858e9);
+	outline-offset: 2px;
+	border-color: #8c8f94;
+	background: #f6f7f7;
+}
+
+.atac-preset.is-active,
+.atac-preset.is-active:hover,
+.atac-preset.is-active:focus {
+	border-color: var(--atac-primary, #3858e9);
+	background: #fff;
+	box-shadow: 0 0 0 1px var(--atac-primary, #3858e9);
+}
+
+.atac-preset.is-active:focus-visible {
+	outline: 2px solid var(--atac-primary, #3858e9);
+	outline-offset: 2px;
 }
 
 .atac-preset-label {
