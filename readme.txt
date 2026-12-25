@@ -2,8 +2,8 @@
 Contributors: adrianifero
 Tags: admin, dashboard, colors, branding, widgets
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 1.1.0
+Tested up to: 7.2
+Stable tag: 1.1.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -49,6 +49,13 @@ Users with the `manage_options` capability (typically Administrators).
 
 == Changelog ==
 
+= 1.1.1 =
+* Match WordPress 7.2 admin colors. The WordPress default starter now uses the Modern scheme, including #3858e9 accents.
+* Sidebar and admin bar submenus follow the active menu palette instead of a fixed charcoal background.
+* Secondary buttons, page title actions, notice links, and info notice borders follow the saved palette.
+* Color customizer starter cards now separate hover, keyboard focus, and the active palette.
+* Tested up to WordPress 7.2.
+
 = 1.1.0 =
 * First public release as AdrianToro Admin Palette.
 * New floating admin color customizer with live preview.
@@ -65,6 +72,9 @@ Users with the `manage_options` capability (typically Administrators).
 * Localization-ready; one or two custom boxes.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Fixes WordPress 7.2 admin color mismatches for submenus, secondary buttons, notice links, and the color customizer.
 
 = 1.1.0 =
 Adds a live admin color customizer. Existing custom dashboard boxes are migrated automatically.

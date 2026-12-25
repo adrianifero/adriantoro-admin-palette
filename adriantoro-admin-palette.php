@@ -3,7 +3,7 @@
  * Plugin Name: AdrianToro Admin Palette
  * Plugin URI:  https://wordpress.org/plugins/adriantoro-admin-palette/
  * Description: Brand your WordPress admin with your own colors, and curate dashboard widgets. Lightweight, no white-label bloat.
- * Version:     1.1.0
+ * Version:     1.1.1
  * Author:      Adrian Toro
  * Author URI:  https://adriantoro.com
  * Text Domain: adriantoro-admin-palette
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ATAC_VERSION', '1.1.0' );
+define( 'ATAC_VERSION', '1.1.1' );
 define( 'ATAC_PLUGIN_FILE', __FILE__ );
 define( 'ATAC_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ATAC_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

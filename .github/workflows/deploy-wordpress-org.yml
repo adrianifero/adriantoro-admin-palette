@@ -1,6 +1,6 @@
 name: Deploy to WordPress.org
 
-# Tag name must be the plugin version: 1.1.0 not v1.1.0.
+# Tag name must be the plugin version: 1.1.1 not v1.1.1.
 # Directory slug: adriantoro-admin-palette.
 on:
   push:
